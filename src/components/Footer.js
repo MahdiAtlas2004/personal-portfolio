@@ -23,7 +23,7 @@ const Footer = () => {
           <Col sm={12} lg={6} className="text-center text-sm-end">
             <div className="social-icon align-items-center d-flex justify-content-lg-end justify-content-center mt-sm-4">
               <a
-                href="www.linkedin.com/in/mahdi-atlas"
+                href="https://linkedin.com/in/mahdi-atlas"
                 rel="noopener noreferrer"
                 target="_blank"
               >
