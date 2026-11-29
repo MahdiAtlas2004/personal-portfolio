@@ -70,7 +70,7 @@ function NavBar() {
           <span className="navbar-text">
             <div className="social-icon align-items-center d-flex">
               <a
-                href="https://linkedin.com/in/mahdi-atlas-59258a289"
+                href="https://linkedin.com/in/mahdi-atlas"
                 rel="noopener noreferrer"
                 target="_blank"
               >
